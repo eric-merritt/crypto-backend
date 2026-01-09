@@ -1,0 +1,28 @@
+[package]
+name = "crypto-backend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aws-lc-rs = { version = "^1.15.2", features = [ "fips" ] }
+axum = "0.8.8"
+bytes = "1.11.0"
+hyper = { version = "1.8.1", features = [
+  "client"
+]}
+thiserror = "2.0.17"
+tokio = { version = "1.49.0", "features" = [
+  "rt-multi-thread",
+  "fs"
+]}
+tokio-rustls = { git = "https://github.com/rustls/tokio-rustls.git", version = "^0.26.4" }
+tower = "0.5.2"
+rustls = { version = "^0.23.36", features = [
+  "aws-lc-rs", "fips"
+]}
+urlencoding = "2.1.3"
+http-body-util = "0.1.2"
+serde = { version = "1", features = ["derive"] }
+hyper-util = "0.1.19"
+hyper-rustls = "0.27.7"
+http-body = "1.0.1"
